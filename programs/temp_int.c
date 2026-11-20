@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main() {
+  int fahr, celsius;
+  int low = 0, high = 300, step = 20;
+  fahr = low;
+  while (fahr <= high) {
+    celsius = 5.0 / 9.0 * (fahr - 32);
+    printf("%6d\t%6d\n", fahr, celsius);
+    fahr = fahr + step;
+  }
+}
