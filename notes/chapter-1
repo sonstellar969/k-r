@@ -36,3 +36,7 @@
 13. The body of this for loop is empty, because all of the work is done in the test and increment parts. But the grammatical rules of C require that a for statement have a body. The isolated semicolon, called a null statement, is there to satidy the requirement
 
 14. A character written between single quotes represents an integer value equal to the numerical value of the character in the machine's character set. This is called character constant, although it is jus another way to write a small integer. So, forexample, 'A' is a character constant; in the ASCII character set its value is 65, the internal representation of the character A. Of course 'A' is to be preferred over 65: its meaning is obvious, and it is independent of a particular character set
+
+`\n` stands for the value of the newline character, which is 10 in ASCII. it is a single character as well a string constant with only one character
+
+
