@@ -26,3 +26,9 @@
 8. The standard library provides several functions for reading or writing one character at a time, of which getchar and putchar are the simplest. Each time it is called, getchar reads the next input character from a text stream and returns that as its value. That is, after c = getchar () the variable c contains the next character of input. The characters normally come from the keyboard; input from files is discussed in Chapter 7.
 
 9.  The function putchar prints a character each time it is called: putchar (c) prints the contents of the integer variable c as a character, usually on the screen. Calls to putchar and printf may be interleaved; the output will appear in the order in which the calls are made.
+
+10. c = (getchar () 1= EOF) - gives either 0 or 1
+
+11. `%ld` - is a foramtter used for the long integer
+
+12. `%f` - is a formatter is used for the both double and float
