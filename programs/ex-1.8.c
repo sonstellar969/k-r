@@ -11,10 +11,13 @@ int main() {
       tabs++;
     } else if (c == '\n') {
       newlines++;
-    } else {
-      printf("None son");
     }
   }
+
+  if (blanks == 0 && tabs == 0 && newlines == 0) {
+    printf("None found");
+  }
+
   printf("Blanks: %d\n", blanks);
   printf("Tabs: %d\n", tabs);
   printf("Newlines: %d\n", newlines);
