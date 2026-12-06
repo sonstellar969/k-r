@@ -1,15 +1,21 @@
 #include <stdio.h>
 
 int main() {
-  int c, count;
-  count = 0;
+  int c, blanks, tabs, newlines;
+  blanks = 0, tabs = 0, newlines = 0;
 
   while ((c = getchar()) != EOF) {
-    if (c == '\n' || '\t' || ' ') {
-      count++;
+    if (c == ' ') {
+      blanks++;
+    } else if (c == '\t') {
+      tabs++;
+    } else {
+      newlines++;
     }
   }
-  printf("%d", count);
+  printf("Blanks: %d\n", blanks);
+  printf("Tabs: %d\n", tabs);
+  printf("Newlines: %d\n", newlines);
 
   return 0;
 }
