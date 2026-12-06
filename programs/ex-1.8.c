@@ -9,8 +9,10 @@ int main() {
       blanks++;
     } else if (c == '\t') {
       tabs++;
-    } else {
+    } else if (c == '\n') {
       newlines++;
+    } else {
+      printf("None son");
     }
   }
   printf("Blanks: %d\n", blanks);
