@@ -31,7 +31,7 @@
 
 11. `%ld` - is a foramtter used for the long integer
 
-12. `%f` - is a formatter is used for the both double and float
+12. `%f` - is a formatter used for the both double and float
 
 13. The body of this for loop is empty, because all of the work is done in the test and increment parts. But the grammatical rules of C require that a for statement have a body. The isolated semicolon, called a null statement, is there to satidy the requirement
 
