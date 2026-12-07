@@ -1,0 +1,2 @@
+- other than tabs, blanks and newlines, if we enter say like `\r` then it count this as a word
+- evem special chars as well
