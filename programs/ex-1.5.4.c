@@ -20,6 +20,8 @@ int main() {
       nw++;
     }
   }
-  printf("%d %d %d\n", nl, nw, nc);
+  printf("Lines: %d\n", nl);
+  printf("Charcacters: %d\n", nc);
+  printf("Words: %d\n", nw);
   return 0;
 }
