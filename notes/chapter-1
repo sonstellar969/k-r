@@ -39,4 +39,6 @@
 
 `\n` stands for the value of the newline character, which is 10 in ASCII. it is a single character as well a string constant with only one character
 
+15. Expressions connected by && or I! are evaluated left to right, and it is guaranteed that evaluation will stop as soon as the truth or falsehood is known
 
+16. 
