@@ -2,14 +2,19 @@
 
 int main() {
   int c, previous;
-  previous = 0;
+  previous = ' ';
   while ((c = getchar()) != EOF) {
-    if (c == ' ' && previous == ' ') {
-      putchar('\n');
+    if (c == ' ' || c == '\n' || c == '\t') {
+      if (previous != ' ' && previous != '\n' && previous != '\t') {
+        putchar('\n');
+      }
     } else {
       putchar(c);
     }
     previous = c;
+  }
+  if (previous != ' ' && previous != '\n' && previous != '\t') {
+    putchar('\n');
   }
   return 0;
 }
