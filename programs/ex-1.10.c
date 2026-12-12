@@ -1,5 +1,8 @@
 #include <stdio.h>
 
+/* copying its input to its output, replacing each taby by '\t', each backspace
+ * by '\b', and each bakslash by '\\' */
+
 int main() {
   int c;
   while ((c = getchar()) != EOF) {

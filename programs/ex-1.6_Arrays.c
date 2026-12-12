@@ -1,5 +1,8 @@
 #include <stdio.h>
 
+/* counting the number of occurrences of each digit, of white space characters,
+ * and all other characters */
+
 int main() {
   int c, nwhite, nother;
   int ndigit[10];

@@ -1,5 +1,7 @@
 #include <stdio.h>
 
+/* to print Celsius to Fahrenheit conversion table */
+
 int main() {
   float fahr, celsius;
   int low = 0, high = 300, step = 20;

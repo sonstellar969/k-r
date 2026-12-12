@@ -1,5 +1,7 @@
 #include <stdio.h>
 
+/* charcter counting using a for loop*/
+
 int main() {
   double cc;
 

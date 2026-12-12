@@ -1,5 +1,7 @@
 #include <stdio.h>
 
+/* printing its input one word per line */
+
 int main() {
   int c, previous;
   previous = ' ';

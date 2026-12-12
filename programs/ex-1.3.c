@@ -1,5 +1,7 @@
 #include <stdio.h>
 
+/* temp conversion program to print a heading table above the program */
+
 int main() {
   int fahr, celsius;
   int low = 0, high = 300, step = 20;

@@ -1,5 +1,6 @@
 #include <stdio.h>
 
+/* testing ex-1.10 to find any bugs */
 #define IN 1
 #define OUT 0
 

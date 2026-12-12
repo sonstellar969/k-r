@@ -1,5 +1,7 @@
 #include <stdio.h>
 
+/* counting lines, words, and characters in an input */
+
 #define IN 1
 #define OUT 0
 

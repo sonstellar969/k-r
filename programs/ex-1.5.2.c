@@ -1,5 +1,7 @@
 #include <stdio.h>
 
+/* charcter counting program */
+
 int main() {
 
   long cc;

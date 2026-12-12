@@ -1,5 +1,7 @@
 #include <stdio.h>
 
+/* counting white spaces (blanks, tab, and newlines) */
+
 int main() {
   int c, blanks, tabs, newlines;
   blanks = 0, tabs = 0, newlines = 0;

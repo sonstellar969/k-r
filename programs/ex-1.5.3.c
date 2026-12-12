@@ -1,5 +1,7 @@
 #include <stdio.h>
 
+/* counting lines in a program */
+
 int main() {
 
   int c, nl;

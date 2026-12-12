@@ -1,5 +1,7 @@
 #include <stdio.h>
 
+/* file copying */
+
 int main() {
   int c;
 
