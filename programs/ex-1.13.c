@@ -3,21 +3,25 @@
 /* printing a historam of the lengths od words in its input. this will be a
  * horizontal histogram */
 
+#define IN 1
+#define OUT 0
+
 int main() {
-  int c, previous, nwords;
-  previous = ' ';
+  int c, state, nc, nw;
+  nc = nw = 0;
+  state = OUT;
+
   while ((c = getchar()) != EOF) {
-    if (c == ' ' || c == '\n' || c == '\t') {
-      if (previous != ' ' && previous != '\n' && previous != '\t') {
-        putchar('\n');
-      }
-    } else {
-      putchar(c);
+    nc++;
+    if (c == '\n') {
+      continue;
     }
-    previous = c;
+    if (c == ' ' || c == '\n' || c == '\t') {
+      state = OUT;
+    } else if (state == OUT) {
+      state = IN;
+      nw++;
+    }
   }
-  if (previous != ' ' && previous != '\n' && previous != '\t') {
-    putchar('\n');
-  }
-  return 0;
+  printf("%d %d\n", nc, nw);
 }
