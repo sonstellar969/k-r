@@ -21,14 +21,18 @@ int main() {
       }
     }
   }
+
+  if (length > 0) {
+    freq[length]++;
+  }
+
   for (int i = 0; i < 30; i++) {
     if (freq[i] > 0) {
-      printf("Length %d: %d\n", i, freq[i]);
-      for (int j = 1; j <= i; j++) {
-        for (int k = 1; k <= j; k++) {
-          printf("* ");
-        }
+      printf("Length %d: ", i);
+      for (int j = 1; j <= freq[i]; j++) {
+        printf("* ");
       }
+      printf("\n");
     }
   }
   return 0;
