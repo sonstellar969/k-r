@@ -4,16 +4,26 @@
  * horizontal histogram */
 
 int main() {
-  int c, nc;
-  nc = 0;
+  int c, length, freq[30];
+  length = 0;
+  for (int i = 0; i < 30; i++) {
+    freq[i] = 0;
+  }
 
   while ((c = getchar()) != EOF) {
+    if (c != ' ' || c != '\n' || c != '\t') {
+      length++;
+    }
     if (c == ' ' || c == '\n' || c == '\t') {
-      continue;
-    } else {
-      nc++;
+      if (length > 0) {
+        freq[length]++;
+      }
+    }
+    length = 0;
+    printf("Length %d: \n", length);
+    for (int i = 0; i < 30; i++) {
+      printf("%d", freq[i]);
     }
   }
-  printf("%d\n", nc);
   return 0;
 }
