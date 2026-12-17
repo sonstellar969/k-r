@@ -11,18 +11,24 @@ int main() {
   }
 
   while ((c = getchar()) != EOF) {
-    if (c != ' ' || c != '\n' || c != '\t') {
+    if (c != ' ' && c != '\n' && c != '\t') {
       length++;
     }
     if (c == ' ' || c == '\n' || c == '\t') {
       if (length > 0) {
         freq[length]++;
+        length = 0;
       }
     }
-    length = 0;
-    printf("Length %d: \n", length);
-    for (int i = 0; i < 30; i++) {
-      printf("%d", freq[i]);
+  }
+  for (int i = 0; i < 30; i++) {
+    if (freq[i] > 0) {
+      printf("Length %d: %d\n", i, freq[i]);
+      for (int j = 1; j <= i; j++) {
+        for (int k = 1; k <= j; k++) {
+          printf("* ");
+        }
+      }
     }
   }
   return 0;
