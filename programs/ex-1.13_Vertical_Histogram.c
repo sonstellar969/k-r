@@ -6,6 +6,7 @@
 int main() {
   int c, length, freq[30], max;
   length = 0;
+
   for (int i = 0; i < 30; i++) {
     freq[i] = 0;
   }
@@ -14,6 +15,7 @@ int main() {
     if (c != ' ' && c != '\n' && c != '\t') {
       length++;
     }
+
     if (c == ' ' || c == '\n' || c == '\t') {
       if (length > 0) {
         freq[length]++;
@@ -46,6 +48,7 @@ int main() {
     }
     printf("\n");
   }
+
   for (int i = 0; i < 30; i++) {
     if (freq[i] > 0) {
       printf("%d ", i);
