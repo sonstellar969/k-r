@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-/* printing a historam of the lengths od words in its input. this will be a
+/* printing a historam of the lengths of the words in its input. this will be a
  * horizontal histogram */
 
 int main() {
