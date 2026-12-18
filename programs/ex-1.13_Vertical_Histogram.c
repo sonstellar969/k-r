@@ -4,7 +4,7 @@
  * a vertical histogram */
 
 int main() {
-  int c, length, freq[30];
+  int c, length, freq[30], max;
   length = 0;
   for (int i = 0; i < 30; i++) {
     freq[i] = 0;
@@ -26,14 +26,31 @@ int main() {
     freq[length]++;
   }
 
+  max = freq[0];
+
   for (int i = 0; i < 30; i++) {
-    if (freq[i] > 0) {
-      printf("Length %d: ", i);
-      for (int j = 1; j <= freq[i]; j++) {
-        printf("* ");
-      }
-      printf("\n");
+    if (freq[i] > max) {
+      max = freq[i];
     }
   }
+
+  for (int row = max; row >= 1; row--) {
+    for (int i = 0; i < 30; i++) {
+      if (freq[i] == 0) {
+        continue;
+      } else if (freq[i] >= row) {
+        printf("* ");
+      } else {
+        printf("  ");
+      }
+    }
+    printf("\n");
+  }
+  for (int i = 0; i < 30; i++) {
+    if (freq[i] > 0) {
+      printf("%d ", i);
+    }
+  }
+  printf("\n");
   return 0;
 }
