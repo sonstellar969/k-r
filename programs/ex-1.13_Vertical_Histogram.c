@@ -5,6 +5,7 @@
 
 int main() {
   int c, length, freq[30];
+  length = 0;
   for (int i = 0; i < 30; i++) {
     freq[i] = 0;
   }
@@ -27,7 +28,7 @@ int main() {
 
   for (int i = 0; i < 30; i++) {
     if (freq[i] > 0) {
-      printf("Length %d: \n", i);
+      printf("Length %d: ", i);
       for (int j = 1; j <= freq[i]; j++) {
         printf("* ");
       }
