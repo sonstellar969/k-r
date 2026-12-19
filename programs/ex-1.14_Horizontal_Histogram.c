@@ -1,10 +1,14 @@
 #include <stdio.h>
 
 /* printing a horizontal histogram of the frquencies of differnt chars in its
- * ouput */
+ * input */
 
 int main() {
   int c, freq[30];
+
+  for (int i = 0; i < 30; i++) {
+    freq[i] = 0;
+  }
 
   while ((c = getchar()) != EOF) {
     freq[c - '0']++;
