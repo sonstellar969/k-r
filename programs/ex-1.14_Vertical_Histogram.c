@@ -24,12 +24,12 @@ int main() {
 
   for (int row = max; row >= 1; row--) {
     for (int i = 0; i < 200; i++) {
-      if (freq[i] == 0) {
-        continue;
-      } else if (freq[i] >= row) {
-        printf("* ");
-      } else {
-        printf(" ");
+      if (freq[i] > 0) {
+        if (freq[i] >= row) {
+          printf("* ");
+        } else {
+          printf("  ");
+        }
       }
     }
     printf("\n");
