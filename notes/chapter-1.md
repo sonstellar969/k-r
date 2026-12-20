@@ -68,3 +68,5 @@
 28. When necessary, a function can modify a variable in the calling function by using **pointers**. The caller passes the address of the variable, and the called function accesses and modifies it indirectly through the pointer
 
 29. **Arrays as Function Arguments** - When an array name is used as a function argument, the address of the beginning (first element) of the array is passed instead of copying the array elements. Since the function receives the address of the array's first element, it can access and modify any element of the original array using subscripting. and unlike ordinary variable arguments, changes made to array elements inside a function can affect the original array
+
+30. The most common type of array in C is the array of characters
