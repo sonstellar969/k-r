@@ -27,7 +27,7 @@
 
 9.  The function putchar prints a character each time it is called: putchar (c) prints the contents of the integer variable c as a character, usually on the screen. Calls to putchar and printf may be interleaved; the output will appear in the order in which the calls are made.
 
-10. c = (getchar () 1= EOF) - gives either 0 or 1
+10. c = (getchar() != EOF) - gives either 0 or 1
 
 11. `%ld` - is a foramtter used for the long integer
 
@@ -35,10 +35,22 @@
 
 13. The body of this for loop is empty, because all of the work is done in the test and increment parts. But the grammatical rules of C require that a for statement have a body. The isolated semicolon, called a null statement, is there to satidy the requirement
 
-14. A character written between single quotes represents an integer value equal to the numerical value of the character in the machine's character set. This is called character constant, although it is jus another way to write a small integer. So, forexample, 'A' is a character constant; in the ASCII character set its value is 65, the internal representation of the character A. Of course 'A' is to be preferred over 65: its meaning is obvious, and it is independent of a particular character set
+14. A character written between single quotes represents an integer value equal to the numerical value of the character in the machine's character set. This is called character constant, although it is just another way to write a small integer. So, forexample, 'A' is a character constant; in the ASCII character set its value is 65, the internal representation of the character A. Of course 'A' is to be preferred over 65: its meaning is obvious, and it is independent of a particular character set
 
 `\n` stands for the value of the newline character, which is 10 in ASCII. it is a single character as well a string constant with only one character
 
 15. Expressions connected by && or I! are evaluated left to right, and it is guaranteed that evaluation will stop as soon as the truth or falsehood is known
 
 16. C functions serve the same general purpose as subroutines and functions in Fortran, and procedures and functions in Pascal
+
+17. Taking as an example from [Power Function](./programs/sec-1.7.c), `int power(int base, int n)` declares the parameter types and names, and the type of the result that that function returns
+
+18. The names used by any function for its parameters are local to its function, and are not visible to any other function and in fact, other routines can use the same names without any conflict
+
+19. Parameter - for a variable named in the paranthesized list in a function definition. and undeclared parameters are taken as `int` or any other returntype
+
+20. Argument - for the value used in a call of the function
+
+21. A value that any function computes is returned to main by the return statement. any expression may follow `return`: `return expression;`
+
+22. the declaration `int power(int m, int n);` from [Power Function](./programs/sec-1.7.c), just before the main says that power is a function that expects two int arguments and returns as int. so this declaration is called a *function prototype*
