@@ -58,3 +58,13 @@
 23. Parameter names are optional in a prototype. so taking as an example from the [Power Function](../programs/sec-1.7.c), the function prototype without parameter names would be `int power(int, int);`
 
 24. Actual Arguments (Arguments) - these are the values or variables you pass when calling a function and Formal Arguments (parameters) - these are the variables declared in the function definition that receive the values
+
+25. **Call by Value** - In C, all function arguments are passed by value. This means the called function receives a copy of the argument's value in a temporary local variable rather than accessing the original variable
+
+26. Changes made to a parameter inside a function do not affect the original argument in the calling function
+
+27. Call by value allows parameters to be treated as conveniently initialized local variables, reducing the need for additional temporary variables and making programs more compact
+
+28. When necessary, a function can modify a variable in the calling function by using **pointers**. The caller passes the address of the variable, and the called function accesses and modifies it indirectly through the pointer
+
+29. **Arrays as Function Arguments** - When an array name is used as a function argument, the address of the beginning (first element) of the array is passed instead of copying the array elements. Since the function receives the address of the array's first element, it can access and modify any element of the original array using subscripting. and unlike ordinary variable arguments, changes made to array elements inside a function can affect the original array
