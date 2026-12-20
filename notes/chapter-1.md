@@ -43,7 +43,7 @@
 
 16. C functions serve the same general purpose as subroutines and functions in Fortran, and procedures and functions in Pascal
 
-17. Taking as an example from [Power Function](./programs/sec-1.7.c), `int power(int base, int n)` declares the parameter types and names, and the type of the result that that function returns
+17. Taking as an example from [Power Function](../programs/sec-1.7.c), `int power(int base, int n)` declares the parameter types and names, and the type of the result that that function returns
 
 18. The names used by any function for its parameters are local to its function, and are not visible to any other function and in fact, other routines can use the same names without any conflict
 
@@ -53,4 +53,4 @@
 
 21. A value that any function computes is returned to main by the return statement. any expression may follow `return`: `return expression;`
 
-22. the declaration `int power(int m, int n);` from [Power Function](./programs/sec-1.7.c), just before the main says that power is a function that expects two int arguments and returns as int. so this declaration is called a *function prototype*
+22. the declaration `int power(int m, int n);` from [Power Function](../programs/sec-1.7.c), just before the main says that power is a function that expects two int arguments and returns as int. so this declaration is called a *function prototype*
