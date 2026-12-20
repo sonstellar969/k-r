@@ -56,3 +56,5 @@
 22. The declaration `int power(int m, int n);` from [Power Function](../programs/sec-1.7.c), just before the main says that power is a function that expects two int arguments and returns as int. so this declaration is called a *function prototype*
 
 23. Parameter names are optional in a prototype. so taking as an example from the [Power Function](../programs/sec-1.7.c), the function prototype without parameter names would be `int power(int, int);`
+
+24. Actual Arguments (Arguments) - these are the values or variables you pass when calling a function and Formal Arguments (parameters) - these are the variables declared in the function definition that receive the values
