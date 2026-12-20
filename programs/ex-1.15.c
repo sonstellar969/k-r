@@ -9,8 +9,7 @@ int main() {
   float fTemp;
   printf("Enter Fahrenheit vale to convert it into Celsius: ");
   scanf("%f", &fTemp);
-  printf("The Celsius equivalent of the fahrenheit value %f is: %f\n", fTemp,
-         fahrToCelsius(fTemp));
+  printf("The Celsius equivalent of the fahrenheit value %f is: %f\n", fTemp, fahrToCelsius(fTemp));
   return 0;
 }
 
