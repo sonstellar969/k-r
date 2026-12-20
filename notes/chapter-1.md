@@ -53,4 +53,6 @@
 
 21. A value that any function computes is returned to main by the return statement. any expression may follow `return`: `return expression;`
 
-22. the declaration `int power(int m, int n);` from [Power Function](../programs/sec-1.7.c), just before the main says that power is a function that expects two int arguments and returns as int. so this declaration is called a *function prototype*
+22. The declaration `int power(int m, int n);` from [Power Function](../programs/sec-1.7.c), just before the main says that power is a function that expects two int arguments and returns as int. so this declaration is called a *function prototype*
+
+23. Parameter names are optional in a prototype. so taking as an example from the [Power Function](../programs/sec-1.7.c), the function prototype without parameter names would be `int power(int, int);`
