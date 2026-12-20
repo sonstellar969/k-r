@@ -41,4 +41,4 @@
 
 15. Expressions connected by && or I! are evaluated left to right, and it is guaranteed that evaluation will stop as soon as the truth or falsehood is known
 
-16. 
+16. C functions serve the same general purpose as subroutines and functions in Fortran, and procedures and functions in Pascal
