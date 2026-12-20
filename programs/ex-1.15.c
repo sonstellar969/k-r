@@ -14,4 +14,6 @@ int main() {
   return 0;
 }
 
-float fahrToCelsius(float fahr) { return (5.0 / 9.0) * (fahr - 32.0); }
+float fahrToCelsius(float fahr) {
+  return (5.0 / 9.0) * (fahr - 32.0);
+}
