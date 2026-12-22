@@ -70,3 +70,7 @@
 29. **Arrays as Function Arguments** - When an array name is used as a function argument, the address of the beginning (first element) of the array is passed instead of copying the array elements. Since the function receives the address of the array's first element, it can access and modify any element of the original array using subscripting. and unlike ordinary variable arguments, changes made to array elements inside a function can affect the original array
 
 30. The most common type of array in C is the array of characters
+
+31. **Character Arrays** - A character array stores a sequence of characters. In C, a string is represented as a character array terminated by the null character `'\0'`, which marks the end of the string
+
+31. **Null Character** `'(\0)'` - Marks the end of a C string
