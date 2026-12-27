@@ -23,7 +23,7 @@ int main() {
   }
   if (max > 0) {
     printf("Longest: %d\n", max);
-    printf("%s", longest);
+    printf("%s\n", longest);
   }
   return 0;
 }
@@ -38,10 +38,6 @@ int get_line(char s[], int lim) {
       s[i] = c;
       i++;
     }
-  }
-  if (c == '\n' && i < lim - 1) {
-    s[i] = c;
-    i++;
   }
   s[i] = '\0';
   return len;
