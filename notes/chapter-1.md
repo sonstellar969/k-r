@@ -74,3 +74,6 @@
 31. **Character Arrays** - A character array stores a sequence of characters. In C, a string is represented as a character array terminated by the null character `'\0'`, which marks the end of the string
 
 31. **Null Character** `'(\0)'` - Marks the end of a C string
+
+32. 32. Characters being integers doesn't mean every character operation should be treated as a numerical operation
+
