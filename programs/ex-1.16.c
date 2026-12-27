@@ -22,6 +22,7 @@ int main() {
     }
   }
   if (max > 0) {
+    printf("Longest: %d\n", max);
     printf("%s", longest);
   }
   return 0;
