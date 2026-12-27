@@ -21,13 +21,13 @@ int main() {
       line[i - 1] = '\0';
       i--;
     }
-    while (line[i - 1] == ' ' || line[i - 1] == '\t') {
+    while (i > 0 && (line[i - 1] == ' ' || line[i - 1] == '\t')) {
       i--;
     }
     line[i] = '\0';
 
     if (line[0] != '\0') {
-      printf(line[i]);
+      printf("%s\n", line);
     }
   }
 }
