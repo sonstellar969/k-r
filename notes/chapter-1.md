@@ -75,5 +75,5 @@
 
 31. **Null Character** `'(\0)'` - Marks the end of a C string
 
-32. 32. Characters being integers doesn't mean every character operation should be treated as a numerical operation
+32. Characters being integers doesn't mean every character operation should be treated as a numerical operation
 
