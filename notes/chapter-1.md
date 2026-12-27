@@ -77,3 +77,32 @@
 
 32. Characters being integers doesn't mean every character operation should be treated as a numerical operation
 
+33. **Local Variables** - Variables declared inside a function are accessible only within that function
+
+35. **Automatic Variables** - Local variables are created when a function is called and destroyed when it returns
+
+36. **Variable Scope** - Determines where a variable can be accessed within a program
+
+37. **Automatic Variable Lifetime** - Automatic variables do not retain their values between function calls
+
+38. **External Variables** - Variables declared outside all functions can be accessed by multiple functions
+
+39. **Global Accessibility** - External variables allow functions to share data without passing it through arguments
+
+40. **External Variable Lifetime** - External variables exist throughout the program's execution and retain their values
+
+41. **External Definition** - An external variable must be defined exactly once outside all functions, allocating storage for it
+
+42. `extern`**Declaration** - Used to access an external variable defined elsewhere without allocating new storage
+
+43. **Header Files** - `.h` files contain declarations of functions and external variables that can be shared across source files
+
+44. **Function Prototypes** - `void` inside a function parameter list explicitly indicates that the function takes no arguments
+
+45. **Definition vs Declaration** - A definition allocates storage for a variable, whereas a declaration specifies its type and name
+
+46. **Drawbacks of External Variables** - Excessive use of external variables makes programs harder to understand, maintain and modify
+
+47. Function Generality - Functions should ideally operate on data passed through arguments rather than depending on specific external variables
+
+48. Good Programming Practice - Prefer local variables and function arguments over external variables unless shared access is genuinely necessary
